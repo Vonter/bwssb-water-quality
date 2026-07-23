@@ -1,0 +1,12 @@
+[project]
+name = "bwssb-water-quality"
+version = "0.1.0"
+description = "Tidy dataset of BWSSB treated sewage water quality readings"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "bs4>=0.0.2",
+    "lxml>=6.1.1",
+    "polars>=1.43.0",
+    "requests>=2.34.2",
+]
